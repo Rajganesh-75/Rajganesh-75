@@ -6,7 +6,7 @@ I build test automation and AI tooling that helps engineering teams ship reliabl
 
 - Current: Senior Automation Engineer at Nomiso, working with Block — AI-assisted QA (Triage Copilot, Preflight, Trailblaze), MCP integrations, POS reliability
 - Previously: iOPEX Technologies, working with Square — Android POS/device automation with Python, Pytest and Google UI Automator
-- 195+ merged pull requests across 12+ repositories in recent roles
+- 310+ merged pull requests over 13+ years (195+ across 12+ repositories in recent fintech roles)
 - AWS Certified Developer – Associate (2025)
 
 ## Featured work

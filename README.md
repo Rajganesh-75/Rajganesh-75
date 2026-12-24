@@ -30,4 +30,4 @@ Python · Pytest · Selenium WebDriver · Google UI Automator · Android Trade F
 - Email: rajganesh47@gmail.com
 - Location: Erode, Tamil Nadu, India
 
-🎓 B.E. in Electronics and Communications Engineering, Kongu Engineering College (2013) · Schooling: Erode Hindu Kalvi Nilayam
+🎓 B.E. in Electronics and Communications Engineering, Kongu Engineering College (2013)
